@@ -1,0 +1,17 @@
+{
+  "elapsed_time": 0.0,
+  "stop_duration": 30.014313459396362,
+  "new_day_waited": 0.0,
+  "round_times": [
+    215.10597801208496,
+    224.1119568347931,
+    224.1101529598236
+  ],
+  "current_round": 3,
+  "end_of_day": false,
+  "max_logged": false,
+  "_round_committed": true,
+  "drive_start": null,
+  "rest_start": "2026-06-28T16:53:43.969114",
+  "saved_at": "2026-06-28T17:06:27.408708"
+}
